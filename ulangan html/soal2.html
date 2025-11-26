@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Zodiak</title>
+</head>
+<body>
+    <h1>Daftar Nama Zodiak</h1>
+    <ul id="zodiak-list"></ul>
+
+    <script>
+        const zodiak = [
+            "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+            "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
+        ];
+
+        const listElement = document.getElementById("zodiak-list");
+
+        zodiak.forEach(function(item) {
+            const listItem = document.createElement("li");
+            listItem.textContent = item;
+            listElement.appendChild(listItem);
+        });
+    </script>
+</body>
+</html>
